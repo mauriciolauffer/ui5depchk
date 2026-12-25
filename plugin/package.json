@@ -19,7 +19,7 @@
     "test": "mocha tests --recursive"
   },
   "dependencies": {
-    "axios": "^0.24.0",
+    "axios": "^0.36.0",
     "node-persist": "^2.1.0",
     "requireindex": "^1.2.0"
   },
